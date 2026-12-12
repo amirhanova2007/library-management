@@ -1,0 +1,17 @@
+
+{
+  "name": "wt2-1-amirkhanova",
+  "version": "1.0.0",
+  "description": "Library and Book Loans Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {}
+}

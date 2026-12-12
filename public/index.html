@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Library Management System</h1>
+        <p>Book Loans and Late Fee Calculator</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Calculate Late Fee</h2>
+
+            <form action="/calculate" method="POST">
+
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate"
+                    name="dueDate" required>
+
+                <label for="returnDate">Return Date</label>
+                <input type="date" id="returnDate"
+                    name="returnDate" required>
+
+                <label for="bookType">Book Type</label>
+                <select id="bookType" name="bookType" required>
+                    <option value="">Select book type</option>
+                    <option value="regular">Regular Book</option>
+                    <option value="rare">Rare Book</option>
+                </select>
+
+                <button type="submit">Calculate Fee</button>
+
+            </form>
+        </section>
+
+        <section class="info">
+            <h2>Late Fee Rules</h2>
+            <p>Regular book: 50 KZT per day</p>
+            <p>Rare book: 200 KZT per day</p>
+            <p>Maximum fee: 5,000 KZT</p>
+        </section>
+
+    </main>
+
+    <footer>
+        Amirkhanova Merey| 253800 | Variant 1
+    </footer>
+
+</body>
+</html>
